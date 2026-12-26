@@ -1,0 +1,180 @@
+{
+ "cycle": "2026-12-26T06:00Z",
+ "provider": "ifs",
+ "lead_h": 12,
+ "valid_from": "2026-12-26T18:00Z",
+ "valid_to": "2026-12-27T18:00Z",
+ "issued": "2026-12-26T12:52Z",
+ "prob": 0.0007,
+ "prob_seeds": [
+  0.0019,
+  0.0002,
+  0.0
+ ],
+ "level": "none",
+ "thresholds": {
+  "watch": 0.0402,
+  "warning": 0.4098
+ },
+ "threshold_stats": {
+  "watch": {
+   "threshold": 0.04,
+   "CSI": 0.302,
+   "POD": 0.858,
+   "precision": 0.318,
+   "alert_rate": 0.123
+  },
+  "warning": {
+   "threshold": 0.41,
+   "CSI": 0.384,
+   "POD": 0.437,
+   "precision": 0.761,
+   "alert_rate": 0.026
+  }
+ },
+ "base_rate": 0.0426,
+ "syowa": {
+  "ivt": 58.4,
+  "iwv": 5.23,
+  "v850": -9.4,
+  "ar_now": false
+ },
+ "attention_by_var": {
+  "w700": 0.175,
+  "mask": 0.16,
+  "u850": 0.152,
+  "v850": 0.14,
+  "u300": 0.118,
+  "z1000": 0.106,
+  "z500": 0.078,
+  "t850": 0.072
+ },
+ "map": "maps/2026122606_ifs.png",
+ "model": {
+  "version": "y24-31903e4",
+  "uses_mask": true,
+  "test_scores": {
+   "ROC_AUC": 0.9569,
+   "PR_AUC": 0.5902,
+   "BSS": 0.3827,
+   "PR_AUC_95": "0.523–0.648",
+   "BSS_95": "0.323–0.436"
+  },
+  "test_period": [
+   2018,
+   2023
+  ],
+  "train_years": [
+   2000,
+   2014
+  ],
+  "target": "昭和基地の格子（69°S, 39.6°E 付近）が今 AR でないとき、次の 24 時間以内に AR が来る確率",
+  "mask_method": {
+   "ivt": "correct",
+   "mode": "anomaly",
+   "lat_range": [
+    0,
+    -90
+   ],
+   "weight": "simple",
+   "frac": 0.3,
+   "min_length": 2000.0,
+   "min_aspect": 2.0,
+   "min_mean_ivt": 100.0,
+   "validated": "ERA5 2019-01 (1 か月): CNN 領域の CSI 0.983 / GFS 2021-06〜2023-12 の 27 時刻: 20–90S の CSI 0.801, CNN 領域の CSI 0.823"
+  }
+ },
+ "source": "ECMWF IFS open data (0.25°, CC BY 4.0): analysis and forecasts",
+ "forecast": [
+  {
+   "step": 0,
+   "valid": "2026-12-26T06:00Z",
+   "ar_prob": 0.0143,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 46.6
+  },
+  {
+   "step": 6,
+   "valid": "2026-12-26T12:00Z",
+   "ar_prob": 0.0037,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 59.3
+  },
+  {
+   "step": 12,
+   "valid": "2026-12-26T18:00Z",
+   "ar_prob": 0.0007,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 58.4
+  },
+  {
+   "step": 18,
+   "valid": "2026-12-27T00:00Z",
+   "ar_prob": 0.0001,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 38.7
+  },
+  {
+   "step": 24,
+   "valid": "2026-12-27T06:00Z",
+   "ar_prob": 0.0001,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 47.9
+  },
+  {
+   "step": 30,
+   "valid": "2026-12-27T12:00Z",
+   "ar_prob": 0.0002,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 66.9
+  },
+  {
+   "step": 36,
+   "valid": "2026-12-27T18:00Z",
+   "ar_prob": 0.0001,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 76.4
+  },
+  {
+   "step": 42,
+   "valid": "2026-12-28T00:00Z",
+   "ar_prob": 0.0,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 74.6
+  },
+  {
+   "step": 48,
+   "valid": "2026-12-28T06:00Z",
+   "ar_prob": 0.0,
+   "ar_level": "none",
+   "ar_syowa": 0,
+   "ar_3x3": 0,
+   "ar_r300": 0,
+   "ivt": 53.4
+  }
+ ]
+}
